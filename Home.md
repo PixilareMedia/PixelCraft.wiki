@@ -2,7 +2,7 @@ Welcome to the PixelCraft wiki!
 
 [Season #1 Info / Help](https://github.com/PixilareGames/PixelCraft/wiki/Season-%231)
 
-Season #2 Info / Help
+[Season #2 Info / Help](https://github.com/PixilareGames/PixelCraft/wiki/Season-%232)
 
 Season #3 Info / Help
 
