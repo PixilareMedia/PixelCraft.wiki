@@ -1,0 +1,114 @@
+
+(Cure Forge Page)
+Season #3
+ 
+
+People on the whitelist 
+
+Herobrain_gamer
+
+GamerGabriel
+
+TheTrueDuality
+
+Eggyladdy
+
+midna_87
+
+FiddleWorm
+
+AnnyongB
+
+Butterminer200
+
+Marco_Lillian
+ 
+
+Customisation Datapacks By MSpaceDev & Phssthpok & Plagiatus & Hardel & DrHaid
+ 
+
+Datapacks
+
+AFK Display
+
+Anti Creeper Grief (For the first few weeks of the server)
+
+Anti Enderman Grief
+
+Anti Ghast Grief
+
+Bible in Minecraft
+
+Customizable Armor Stands
+
+Double Shulker Shells
+
+Dragon Drops Elytra
+
+More Mob Heads
+
+Multiplayer Sleep
+
+Nether Portal Coords
+
+Pillager Tools
+
+Redstone Rotation Wrench
+
+Silence Mobs
+
+Spawning Spheres
+
+Technical Enchant
+
+Terracotta Rotation Wrench
+
+Thunder Shrine
+
+Track Raw Statistics
+
+Track Statistics
+
+
+Custom Crafting
+
+12 Trapdoors
+
+4 Bark Blocks
+
+Wool to String
+
+Uncraftable Ice (Blue Ice to Packed Ice)
+
+Sandstone Dyeing (Sandstone to Red Sandstone)
+
+Uncraftable Nether Wart Block
+
+Universal Dyeing
+
+Renewable Coral Block (3x3 Grid)
+
+More Stairs Crafting
+
+Back To Blocks (Stairs / Slabs Back Into Blocks)
+
+Rotten Flesh To Leather
+
+Coal To Ink Sacs
+
+More Bricks Crafting
+
+Craftable Gravel
+
+Dropper To Dispenser
+
+Craftable Horse Armor
+
+
+Datapacks can be created with https://vanillatweaks.net
+
+https://www.planetminecraft.com/mod/enchant-datapack-1-13/
+
+https://github.com/DrHaid/bible-in-minecraft
+
+Default 1.14 Generation
