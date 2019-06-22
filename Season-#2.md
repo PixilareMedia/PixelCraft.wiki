@@ -6,25 +6,44 @@ We had data packs to help relive some of the problems with 1.13.2 and add things
 
 
 (Curse Forge Page)
+
 Season #2 
 
 People on the whitelist
+
 Herobrain_gamer
+
 GamerGabriel
+
 minda_87
+
 EggplantPrefix
+
 FiddleWorm
+
 TheTrueDuality
+
 Butterminer200
+
 ELECICITY
+
 grassfang99
+
 SkyPixels21
+
 sparklevamp02
+
 Livvie24
+
 Marco_Lillian
+
 CatSandWich999
+
 Iruka77
 
+
 Assets Used
+
 Data Packs By MSpaceDev & Phssthpok & Plagiatus
+
 Default Amplified Generation
