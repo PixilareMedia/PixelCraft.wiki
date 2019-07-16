@@ -158,8 +158,6 @@ Craftable Saddles & Name Tags
 Datapacks can be created with https://vanillatweaks.net
 
 https://www.planetminecraft.com/mod/enchant-datapack-1-13/
-***
-
 
 https://www.planetminecraft.com/mod/orium-1-0-advanced-resource-processing-and-item-enchanting/
 
