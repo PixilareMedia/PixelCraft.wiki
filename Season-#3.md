@@ -2,9 +2,12 @@
 (Cure Forge Page)
 
 Season #3
- 
 
-People on the whitelist 
+ 
+
+People on the whitelist
+
+ 
 
 Herobrain_gamer
 
@@ -22,15 +25,49 @@ AnnyongB
 
 Butterminer200
 
+_Pengu__
+
+IDontToggle__
+
+WolvesWing
+
+(These May Never Play)
+
+sparklevamp02
+
 Marco_Lillian
 
+Iruka77
 
+UBAF_Inferno
 
+SkyPixels21
 
-Customisation Datapacks By MSpaceDev & Phssthpok & Plagiatus & Hardel & DrHaid
+dieing
 
+Livvie24
 
+ELECTICITY
 
+CatSandWich999
+
+SW_MC
+
+_Blaze_
+
+(These ARe ALTS)
+
+ZeroFang666
+
+wolfcat01
+
+willongnose
+
+ 
+
+Customisation Datapacks By MSpaceDev & Phssthpok & Plagiatus & Hardel & DrHaid
+
+ 
 
 Datapacks
 
@@ -74,8 +111,9 @@ Track Raw Statistics
 
 Track Statistics
 
+ 
 
-
+ 
 
 Custom Crafting
 
@@ -111,13 +149,16 @@ Dropper To Dispenser
 
 Craftable Horse Armor
 
+ 
 
+ 
 
-
-Datapacks can be created with https://vanillatweaks.net
+Datapacks can be created with https://vanillatweaks.net
 
 https://www.planetminecraft.com/mod/enchant-datapack-1-13/
 
 https://github.com/DrHaid/bible-in-minecraft
+
+ 
 
 Default 1.14 Generation
