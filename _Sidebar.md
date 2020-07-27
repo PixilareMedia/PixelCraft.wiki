@@ -10,6 +10,7 @@
     * [Vanilla Tweaks Crafting Tweaks](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%234#vanilla-tweaks-provided-crafting-tweaks)
   * [Plugins](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%234#papermc-plugins-used-in-pcs4)
 * [Season #3](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%233)
+  * [Info](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%233#info)
   * [The Whitelist](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%233#people-on-the-whitelist)
   * [DataPacks](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%233#datapacks)
   * [Custom Crafting](https://github.com/PixilareMedia/PixelCraft/wiki/Season-%233#custom-crafting)
