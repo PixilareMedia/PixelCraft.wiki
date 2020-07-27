@@ -1,9 +1,6 @@
-
-(Cure Forge Page)
-
 # Season #3
-
- 
+## Info
+Season #3 was a fun season that well yes it techincally lasted 1 full year most members had stopped playing in December 2019 but the biggest thing that I think we took away from this season is try and play near each other, and don't add things that change the game way too much to make it feel like a modded world.
 
 ## People on the whitelist
 * Herobrain_gamer
