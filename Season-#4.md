@@ -83,7 +83,7 @@
 * Unpackable Wool
 * Universal Dyeing
 
-# [PaperMC](https://papermc.io/) Plugins Used In PCS4
+# [SpigotMC](https://www.spigotmc.org/) Plugins Used In PCS4
 * [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/)
 * [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)
 * [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
@@ -92,3 +92,4 @@
 * [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-16.19273/)
 * [PvPToggle](https://www.spigotmc.org/resources/pvptoggle.49112/)
 * [Shopkeepers](https://dev.bukkit.org/projects/shopkeepers)
+* [WorldEdit](https://dev.bukkit.org/projects/worldedit)
