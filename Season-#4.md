@@ -39,23 +39,27 @@
 * Invisible Item Frames
 * Pregen
 
-## [Vanilla Tweaks](https://vanillatweaks.net/share#bkCNfB) Provided Datapacks
+## [Vanilla Tweaks](https://vanillatweaks.net/share#5kqTCE) Provided Datapacks
 * AFK Display
 * Anti Enderman Grief
 * Anti Ghast Grief
 * Armour Statues
+* Armored Elytra
+* Cauldron Concrete
 * Coordinates Hud
 * Count Mob Deaths
 * Custom Nether Portals
 * Double Shulker Shells
 * Dragon Drops
 * Durability Ping
+* Fast Leaf Decay
+* Gem Villagers
+* Graves
 * Item Averages
 * Larger Phantoms
 * More Mob Heads
 * Multiplayer Sleep
 * Nether Portal Coords
-* Player Graves
 * Player Head Drops
 * Redstone Rotation Wrench
 * Silence Mobs
@@ -64,38 +68,45 @@
 * Thunder Shrine
 * Track Raw Statistics
 * Track Statistics
+* Treasure Gems
 * Villager Workstation Highlights
-* Wandering Trades + Hermit Heads
+* Wandering Trades Hermit Edition
 
-## [Vanilla Tweaks](https://vanillatweaks.net/share#zava01) Provided Crafting Tweaks
-* 12 Trapdoors
-* 4 Bark Blocks
+## [Vanilla Tweaks](https://vanillatweaks.net/share#lG2pgD) Provided Crafting Tweaks
 * Back to Blocks
+* Dropper to Dispenser
+* Rotten Flesh to Leather
 * Charcoal to Black Dye
 * Coal to Black Dye
-* Craftable Blackstone
-* Craftable Gravel
-* Craftable Name Tags
-* Dropper to Dispenser
-* Equestrian Crafting
-* More Bricks Crafting
-* More Stairs Crafting
-* Renewable Coral Blocks 3x3
-* Rotten Flesh to Leather
 * Sandstone Dyeing
-* Straight to Shapeless
-* Unpackable Ice
-* Unpackable Nether Wart Block
-* Unpackable Wool
 * Universal Dyeing
+* Straight to Shapeless
+* Blackstone Cobblestone
+* Power to Glass
+* More Trapdoors
+* More Bark
+* More Stairs
+* More Bricks
+* Craftable Gravel
+* Craftable Horse Armor
+* Craftable Coral Blocks 3x3
+* Craftable Name Tags
+* Craftable Blackstone
+* Unpackable Ice
+* Unpackable Nether Wart
+* Unpackable Wool
 
-# [SpigotMC](https://www.spigotmc.org/) Plugins Used In PCS4
+# [PaperMC](https://papermc.io/) Plugins Used In PCS4
 * [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/)
+* [DeluxeMenues](https://www.spigotmc.org/resources/deluxemenus.11734/)
 * [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)
 * [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
 * [GSit](https://www.spigotmc.org/resources/gsit-sit-on-nice-seats-and-chairs-wherever-you-want-1-11-x-1-16-x.62325/)
 * [LuckPerms](https://luckperms.net/)
 * [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-16.19273/)
+* [OpenInv](https://dev.bukkit.org/projects/openinv)
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 * [PvPToggle](https://www.spigotmc.org/resources/pvptoggle.49112/)
 * [Shopkeepers](https://dev.bukkit.org/projects/shopkeepers)
+* [TAB](https://www.spigotmc.org/resources/tab-1-5-x-1-16-2.57806/)
 * [WorldEdit](https://dev.bukkit.org/projects/worldedit)
