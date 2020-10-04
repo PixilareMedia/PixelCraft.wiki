@@ -100,6 +100,8 @@
 * [CoreProtect](https://www.spigotmc.org/resources/coreprotect.8631/)
 * [DeluxeMenues](https://www.spigotmc.org/resources/deluxemenus.11734/)
 * [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/)
+* [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
+* [Dynmap GriefPrevention](https://github.com/Beez0r/Dynmap-GriefPrevention)
 * [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
 * [GSit](https://www.spigotmc.org/resources/gsit-sit-on-nice-seats-and-chairs-wherever-you-want-1-11-x-1-16-x.62325/)
 * [LuckPerms](https://luckperms.net/)
