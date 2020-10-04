@@ -21,6 +21,8 @@
 * SKstarbreaker
 * IItsBradyy
 * noodleluwu
+* nerdnation454
+* BurningOrphans
 * willongnose
 
 # World Settings
@@ -72,7 +74,7 @@
 * Villager Workstation Highlights
 * Wandering Trades Hermit Edition
 
-## [Vanilla Tweaks](https://vanillatweaks.net/share#lG2pgD) Provided Crafting Tweaks
+## [Vanilla Tweaks](https://vanillatweaks.net/share#GADoKZ) Provided Crafting Tweaks
 * Back to Blocks
 * Dropper to Dispenser
 * Rotten Flesh to Leather
